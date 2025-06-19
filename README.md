@@ -1,21 +1,32 @@
-- 👋 Hi, I’m Sandeep Garg, a Frontend Developer.
-- 👀 I’m currently working at Virtusa Consulting
-- 💞️ I’m looking to collaborate on the same 
+# Hello there! 👋🏻 I am Sandeep Garg! <img src="https://i.imgur.com/veZrcC7.gif" alt="Meaow" width="50" />
+
+I am Sandeep Garg 🙋🏻‍♂️, a amateur baller, Car Enthusiast, a passionate Front End Developer, Web Developer Evangelist & Consultant.
+
+Currently, I am a SSE at Virtusa Consulting 🏢.
+
+<br/>
+
+- 🌱 I’m currently learning ...
+
+ <img src="https://cdn.worldvectorlogo.com/logos/typescript.svg" alt="TypeScript" title="TypeScript" width="50" height="50" > &nbsp;
+<img src="https://cdn.worldvectorlogo.com/logos/webpack-icon.svg" alt="webpack" title="Webpack" width="50" height="50" > &nbsp;
+
+    
+- 🧰 Stuff I might be able to help you with ...
+
+ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" title="HTML" width="50" height="50" > &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" title="CSS" width="50" height="50" > &nbsp;
+  <img src="https://cdn.worldvectorlogo.com/logos/logo-javascript.svg" alt="JavaScript" title="JavaScript" width="50" height="50" > &nbsp;
+    <img src="https://cdn.worldvectorlogo.com/logos/react-2.svg" alt="react.js" title="React.Js" width="50" height="50" > &nbsp;
+   <img src="https://cdn.worldvectorlogo.com/logos/redux.svg" alt="redux" title="Redux" width="50" height="50" > &nbsp;
+  <img src="https://cdn.worldvectorlogo.com/logos/redux-saga.svg" alt="redux-saga" title="Redux Saga" width="70" height="50" > &nbsp;
+    <img src="https://cdn.worldvectorlogo.com/logos/git-icon.svg" alt="" title="git" width="50" height="50" > &nbsp;
+
+<br/>
+
 - 📫 How to reach me:- 
     [LinkedIn](https://www.linkedin.com/in/sandeep005/)
     [Gmail](sandeepgarg14319@gmail.com)
-    
-### Languages and Tools:
-
-<img align="left" alt="Visual Studio Code" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="JavaScript" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="Git" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png" />
-<img align="left" alt="GitHub" width="26px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="Node.js" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-
-<br />
 
 <!---
 sandeep8080/sandeep8080 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
