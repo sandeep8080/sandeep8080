@@ -45,11 +45,6 @@ React Testing Library &nbsp;|&nbsp; axe-core &nbsp;|&nbsp; WCAG 2.1
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sandeep8080&show_icons=true&hide_border=true&count_private=true" alt="GitHub Stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeep8080&layout=compact&hide_border=true" alt="Top Languages" height="160">
-</p>
-
 
 <!---
 sandeep8080/sandeep8080 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
